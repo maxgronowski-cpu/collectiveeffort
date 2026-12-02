@@ -10,6 +10,11 @@
         {
           "url": "https://www.youtube.com/watch?v=lnZx5ICbLvI",
           "_block": "video"
+        },
+        {
+          "image": "/media/projects/22aeae5bbc39c4e6d28e7204.jpg",
+          "alt": "zine",
+          "_block": "image"
         }
       ]
     },
