@@ -1,0 +1,79 @@
+media:
+  input: media/projects
+  output: /media/projects
+  extensions: [jpg, jpeg, png, webp, avif, gif]
+  rename: random
+
+content:
+  - name: projects
+    label: Projects
+    type: file
+    path: content/projects.json
+    format: json
+    operations:
+      delete: false
+    fields:
+      - name: projects
+        label: Projekty
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{title}'
+        fields:
+          - name: id
+            type: uuid
+            hidden: true
+          - name: title
+            label: Tytuł projektu
+            type: string
+            required: true
+          - name: date
+            label: Data projektu
+            type: date
+            required: true
+            options:
+              format: yyyy-MM-dd
+          - name: published
+            label: Pokaż na stronie
+            type: boolean
+            default: false
+            description: Włącz, gdy wpis jest gotowy. Data określa kolejność, nie termin publikacji.
+          - name: body
+            label: Opis / credits
+            type: text
+            description: Tekst pod tytułem. Puste linie tworzą odstępy między akapitami.
+          - name: media
+            label: Zdjęcia i filmy
+            type: block
+            list: true
+            description: Dodawaj i przeciągaj elementy, aby zmienić ich kolejność.
+            blocks:
+              - name: image
+                label: Zdjęcie
+                fields:
+                  - name: image
+                    label: Plik zdjęcia
+                    type: image
+                    required: true
+                  - name: alt
+                    label: Opis zdjęcia dla czytników ekranu
+                    type: string
+                    required: true
+                  - name: caption
+                    label: Podpis / credits
+                    type: string
+              - name: video
+                label: Film z Vimeo lub YouTube
+                fields:
+                  - name: url
+                    label: Link do filmu
+                    type: string
+                    required: true
+                    description: Wklej link HTTPS z YouTube, youtu.be lub Vimeo. Film musi pozwalać na osadzanie.
+                    pattern:
+                      regex: '^https://(www\.)?(youtube\.com/(watch\?v=|shorts/|live/|embed/)|youtu\.be/|vimeo\.com/|player\.vimeo\.com/video/).+'
+                      message: Wklej pełny link HTTPS do filmu z YouTube lub Vimeo.
+                  - name: caption
+                    label: Podpis / credits
+                    type: string
