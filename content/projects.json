@@ -58,6 +58,25 @@
           "_block": "image"
         }
       ]
+    },
+    {
+      "id": "975e0b3b-c823-4f31-bc3f-3978ded9815e",
+      "title": "SOBEL SEKSMISJA",
+      "date": "2026-10-22",
+      "published": true,
+      "body": "photography by Max Gronowski\nfemale model styling by Paulina Jaworska",
+      "media": [
+        {
+          "image": "/media/projects/f2663bd017cd22ef1ff47686.jpg",
+          "alt": "Sobel and Zosia in the room with red carpet",
+          "_block": "image"
+        },
+        {
+          "image": "/media/projects/482d066caa868e83db2fde8e.jpg",
+          "alt": "Sobel and Zosia in the room with red carpet",
+          "_block": "image"
+        }
+      ]
     }
   ]
 }
