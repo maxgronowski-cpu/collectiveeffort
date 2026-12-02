@@ -10,23 +10,31 @@
         {
           "url": "https://www.youtube.com/watch?v=lnZx5ICbLvI",
           "_block": "video"
-        },
-        {
-          "image": "/media/projects/22aeae5bbc39c4e6d28e7204.jpg",
-          "alt": "zine",
-          "_block": "image"
         }
       ]
     },
     {
       "id": "a815a885-9f82-4f06-a21b-49a038e463d7",
-      "title": "ZALIA ",
+      "title": "ZALIA",
       "date": "2026-06-19",
-      "published": false,
+      "published": true,
       "body": "art direction Marcelina Królikowska\nvideo edited by Igor Kaczmarek",
       "media": [
         {
           "url": "https://www.youtube.com/watch?v=e8pRGY3jGaE&list=RDe8pRGY3jGaE&start_radio=1",
+          "_block": "video"
+        }
+      ]
+    },
+    {
+      "id": "d782c5bc-816d-4276-be08-915629a3a50c",
+      "title": "PROMETH",
+      "date": "2026-11-12",
+      "published": false,
+      "body": "direction & editing Igor Kaczmarek\nshot by Eliasz Hułas & Igor Kaczmarek\nset assist Mikołaj Śliwiński",
+      "media": [
+        {
+          "url": "https://www.youtube.com/watch?v=bH_bsza8KNM&list=RDbH_bsza8KNM&start_radio=1",
           "_block": "video"
         }
       ]
