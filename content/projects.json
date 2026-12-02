@@ -36,6 +36,26 @@
         {
           "url": "https://www.youtube.com/watch?v=bH_bsza8KNM&list=RDbH_bsza8KNM&start_radio=1",
           "_block": "video"
+        },
+        {
+          "image": "/media/projects/61318a6203aecca2d9ea6535.jpg",
+          "alt": "prometh by Igor",
+          "_block": "image"
+        },
+        {
+          "image": "/media/projects/417afe1cd969133abd517ebf.jpg",
+          "alt": "prometh by Eliasz",
+          "_block": "image"
+        },
+        {
+          "image": "/media/projects/9b07dad142a1f2a14aa37599.jpg",
+          "alt": "prometh by Igor",
+          "_block": "image"
+        },
+        {
+          "image": "/media/projects/5a074ef2c662fd7efe9709b9.jpg",
+          "alt": "prometh by Igor",
+          "_block": "image"
         }
       ]
     }
