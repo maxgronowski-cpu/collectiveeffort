@@ -12,6 +12,19 @@
           "_block": "video"
         }
       ]
+    },
+    {
+      "id": "a815a885-9f82-4f06-a21b-49a038e463d7",
+      "title": "ZALIA",
+      "date": "2026-06-19",
+      "published": false,
+      "body": "art direction Marcelina Królikowska\nvideo edited by Igor Kaczmarek",
+      "media": [
+        {
+          "url": "https://www.youtube.com/watch?v=e8pRGY3jGaE&list=RDe8pRGY3jGaE&start_radio=1",
+          "_block": "video"
+        }
+      ]
     }
   ]
 }
