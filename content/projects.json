@@ -140,6 +140,25 @@
           "_block": "video_file"
         }
       ]
+    },
+    {
+      "id": "09d870e2-d09c-47f1-ac94-78858196a9f8",
+      "title": "RECORD GLASSES",
+      "date": "2026-04-22",
+      "published": false,
+      "body": "photo/model by Max Gronowski\nphoto/model by Paulina Jaworska",
+      "media": [
+        {
+          "image": "/media/projects/0eea2b06ab790986d1c2007e.jpg",
+          "alt": "Max is wearing vintage transparent Gucci glasses",
+          "_block": "image"
+        },
+        {
+          "image": "/media/projects/109e8f86deb0f54476ded92f.jpg",
+          "alt": "Paulina is wearing vintage white Dior glasses",
+          "_block": "image"
+        }
+      ]
     }
   ]
 }
