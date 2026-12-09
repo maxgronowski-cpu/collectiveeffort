@@ -173,6 +173,25 @@
           "_block": "image"
         }
       ]
+    },
+    {
+      "id": "2ef8aedf-39d1-49ac-8660-21b451b9500d",
+      "title": "PROSTO AW25 LOOKBOOK",
+      "date": "2025-11-05",
+      "published": false,
+      "body": "photo by Max Gronowski\nstyling by Paulina Jaworska",
+      "media": [
+        {
+          "image": "/media/projects/a2d937a7b25028c6ec5244a4.jpeg",
+          "alt": "a few styles of Prosto AW25",
+          "_block": "image"
+        },
+        {
+          "image": "/media/projects/2e2fe2a60c0b7ca004de3081.jpg",
+          "alt": "silhouette of a guy and the plane and the fence",
+          "_block": "image"
+        }
+      ]
     }
   ]
 }
