@@ -77,6 +77,38 @@
           "_block": "image"
         }
       ]
+    },
+    {
+      "id": "56c832f0-ae7c-400d-80cd-f1024fb5abc9",
+      "title": "MISBHV CREATIVE PARNTER",
+      "date": "2026-12-09",
+      "published": false,
+      "body": "From April 2026 some of us are part of the new MISBHV team, helping navigate brand in the Marketing, Creative and Strategic fields.\n\nMax Gronowski - Brand Direction\nPaulina Jaworska - Art Direction",
+      "media": [
+        {
+          "image": "/media/projects/1408dd32ee7d913209afac84.jpg",
+          "alt": "Fifi behind the glass in Objet de desir MISBHV longsleeve",
+          "caption": "Photography by Max Gronowski, Styling by Paulina Jaworska",
+          "_block": "image"
+        },
+        {
+          "image": "/media/projects/62dc6cb0a56dc887c1462c76.avif",
+          "alt": "Ilya walks in the bright setting wearing MISBHV denim",
+          "caption": "Photography by Max Gronowski, Styling by Paulina Jaworska",
+          "_block": "image"
+        },
+        {
+          "image": "/media/projects/5469d9c94e457fd1e8e8ded0.jpg",
+          "alt": "Maria looks at the mirror in MISBHV Swimwear and Olek sits on the chair next",
+          "caption": "Photography by Max Gronowski, Styling by Paulina Jaworska",
+          "_block": "image"
+        },
+        {
+          "file": "/media/projects/46f363fb134b079a7d718586.mp4",
+          "caption": "Directed by Max Gronowski & Paulina Jaworska, Edited by Igor Kaczmarek",
+          "_block": "video_file"
+        }
+      ]
     }
   ]
 }
