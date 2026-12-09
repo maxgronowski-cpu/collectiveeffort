@@ -127,6 +127,19 @@
           "_block": "image"
         }
       ]
+    },
+    {
+      "id": "6780d012-0fe0-4a19-93d4-a5303f34ed94",
+      "title": "PROSTO AW24",
+      "date": "2026-12-09",
+      "published": false,
+      "body": "dir/dop by Max Gronowski\nassisted/edited by Igor Kaczmarek\nassisted by Mikołaj Śliwiński",
+      "media": [
+        {
+          "file": "/media/projects/f7b1324a70cb3f4260ec5e15.mp4",
+          "_block": "video_file"
+        }
+      ]
     }
   ]
 }
