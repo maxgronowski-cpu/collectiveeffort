@@ -1,7 +1,7 @@
 media:
   input: media/projects
   output: /media/projects
-  extensions: [jpg, jpeg, png, webp, avif, gif]
+  extensions: [jpg, jpeg, png, webp, avif, gif, mp4]
   rename: random
 
 content:
@@ -24,27 +24,32 @@ content:
           - name: id
             type: uuid
             hidden: true
+
           - name: title
             label: Tytuł projektu
             type: string
             required: true
+
           - name: date
             label: Data projektu
             type: date
             required: true
             options:
               format: yyyy-MM-dd
+
           - name: published
             label: Pokaż na stronie
             type: boolean
             default: false
             description: Włącz, gdy wpis jest gotowy. Data określa kolejność, nie termin publikacji.
+
           - name: body
             label: Opis / credits
             type: text
             description: Tekst pod tytułem. Puste linie tworzą odstępy między akapitami.
+
           - name: media
-            label: Zdjęcia i filmy
+            label: Zdjęcia, filmy i HTML
             type: block
             list: true
             description: Dodawaj i przeciągaj elementy, aby zmienić ich kolejność.
@@ -56,13 +61,57 @@ content:
                     label: Plik zdjęcia
                     type: image
                     required: true
+                    options:
+                      extensions: [jpg, jpeg, png, webp, avif, gif]
+
                   - name: alt
                     label: Opis zdjęcia dla czytników ekranu
                     type: string
                     required: true
+
                   - name: caption
                     label: Podpis / credits
                     type: string
+
+              - name: video_file
+                label: Film MP4
+                fields:
+                  - name: file
+                    label: Plik filmu MP4
+                    type: file
+                    required: true
+                    description: Wgraj lub wybierz plik w formacie MP4.
+                    options:
+                      extensions: [mp4]
+
+                  - name: caption
+                    label: Podpis / credits
+                    type: string
+
+              - name: html
+                label: HTML / embed
+                fields:
+                  - name: html
+                    label: Kod HTML
+                    type: code
+                    required: true
+                    description: Wklej kod osadzenia lub własny HTML. Używaj pełnych linków HTTPS do zewnętrznych zasobów.
+                    options:
+                      format: html
+
+                  - name: height
+                    label: Wysokość osadzenia (px)
+                    type: number
+                    default: 480
+                    description: Dopasuj wysokość do zawartości. Szerokość dopasuje się do kolumny projektu.
+                    options:
+                      min: 100
+                      max: 2400
+
+                  - name: caption
+                    label: Podpis / credits
+                    type: string
+
               - name: video
                 label: Film z Vimeo lub YouTube
                 fields:
@@ -74,6 +123,7 @@ content:
                     pattern:
                       regex: '^https://(www\.)?(youtube\.com/(watch\?v=|shorts/|live/|embed/)|youtu\.be/|vimeo\.com/|player\.vimeo\.com/video/).+'
                       message: Wklej pełny link HTTPS do filmu z YouTube lub Vimeo.
+
                   - name: caption
                     label: Podpis / credits
                     type: string
